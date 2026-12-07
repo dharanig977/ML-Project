@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local software installers
+AppFiles/
+*.dmg
+*.pkg
+Miniconda3-*.sh
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Local environment secrets
+.env.*
+!.env.example

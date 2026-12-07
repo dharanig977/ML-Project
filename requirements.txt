@@ -1,0 +1,14 @@
+pandas
+numpy
+seaborn
+scikit-learn
+tensorflow
+keras
+matplotlib
+seaborn
+nltk
+spacy
+opencv-python
+flask
+jupyterlab
+-e .
